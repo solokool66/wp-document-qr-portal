@@ -15,7 +15,7 @@ A high-performance WordPress plugin combining interactive client-side vector QR 
 ---
 
 ## 🏗️ System Architecture
-
+ 
 ```mermaid
 flowchart TD
     A["Admin / Frontend Portal\n(Shortcode & Upload Panel)"] --> B{"Input Mode"}
